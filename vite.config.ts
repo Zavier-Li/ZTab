@@ -1,10 +1,12 @@
 import { defineConfig } from "vite";
+import { judgePlugin } from "./server/judge";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
 import { fileURLToPath, URL } from "node:url";
 export default defineConfig({
   plugins: [
+    judgePlugin(),
     react(),
     tailwindcss(),
     VitePWA({
@@ -32,5 +34,5 @@ export default defineConfig({
     }),
   ],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
-  server: { port: 5173, strictPort: true },
+  server: { port: 5173, strictPort: true, fs: { deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/output/**'] } },
 });

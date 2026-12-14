@@ -1,0 +1,14 @@
+{
+  "motion": "This House would make urban public transport free.",
+  "english": false,
+  "speeches": {
+    "PM": "We remove fares on city buses and trains, funded by a progressive local tax. Low-income workers turn down distant shifts because daily fares eat their wages. Free travel makes these jobs worth taking.",
+    "LO": "At rush hour the bus is already full. Without more seats, free fares lengthen queues and workers cannot reliably arrive. Spend that tax on frequent services instead.",
+    "DPM": "The opposition assumes all trips happen at rush hour. Cleaners travel before dawn and carers change sites at midday. Those empty seats can create access today without waiting years for new routes.",
+    "DLO": "Even off peak a free bus that runs once an hour cannot connect two short shifts. Frequency helps both existing riders and new ones. Drivers with cars will not switch if journeys remain slow.",
+    "MG": "Means-tested discounts miss informal workers without payslips. Universal free boarding removes the need to prove poverty and stops people being turned away while applications are processed. These are precisely the riders least able to wait.",
+    "MO": "Local tax revenue is least reliable during recessions, when people need transit most. Removing fare revenue leaves operators dependent on annual budget votes. Politicians protect visible downtown lines and cut peripheral routes first.",
+    "GW": "More buses cannot help someone refused a pass today. Opening showed cheaper trips, but our distinct claim is immediate inclusion for undocumented earners. A certain barrier at every boarding outweighs possible delays on some routes.",
+    "OW": "A free ticket on a cancelled route buys nothing. Compare the city's ability to sustain service across a downturn with the short-term access gain. Our opening showed queues now, our side also explains why outer districts lose the service altogether."
+  }
+}

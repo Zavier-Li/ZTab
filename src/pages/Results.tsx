@@ -2,6 +2,7 @@ import {persistScoreDraft, readScoreDraft} from '@/lib/score-autosave';
 import type {ScoreDraft} from '@/lib/types';
 import {TableFrame} from '@/components/shared';
 import { ReportExport } from '@/components/ReportExport';
+import { AgentJudge } from '@/components/AgentJudge';
 import { t as tr } from "@/lib/i18n";
 import { useRef, useState, type FormEvent } from "react";
 import { ArrowRight, Save, CheckCircle2, ClipboardList, LockKeyhole, Upload, Download, Check, } from "lucide-react";
@@ -245,5 +246,9 @@ function ScoreRoom({ p, room, round, index, locked, notify }: PageProps & {
         })}
       </div>
       {status === 'draft' && error && <p className="compact-score-error" role="alert">{tr(error)}</p>}
+      <div hidden={!expanded}><AgentJudge key={room.teamIds.join(',')} venue={venue}
+        teams={room.teamIds.map(id => p.teams.find(t => t.id === id)!)}
+        disabled={locked || status === 'saving'}
+        apply={next => { setJudge('official'); change(next, true); }}/></div>
     </section>;
 }
